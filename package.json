@@ -1,0 +1,23 @@
+{
+      "name": "socket-server",
+        "version": "1.0.0",
+          "description": "",
+            "type": "module",
+              "main": "socket_server.js",
+                "scripts": {
+                    "start": "node socket_server.js",
+                        "dev": "nodemon socket_server.js"
+                          },
+                            "keywords": [],
+                              "author": "",
+                                "license": "ISC",
+                                  "dependencies": {
+                                      "@aws-sdk/client-s3": "^3.920.0",
+                                          "dotenv": "^17.2.3",
+                                              "express": "^5.1.0",
+                                                  "jsonwebtoken": "^9.0.2",
+                                                      "socket.io": "^4.8.1",
+                                                          "uuid": "^13.0.0"
+                                                  
+                                                            }
+}
